@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "io.github.yungplant.ape.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"BlockMixin",
+		"EnchantmentHelperMixin",
+		"ServerPlayerGameModeMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

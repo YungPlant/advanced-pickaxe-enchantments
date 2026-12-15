@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "advanced_pickaxe_enchantments:auto_smelt",
+    "advanced_pickaxe_enchantments:vein_miner",
+    "advanced_pickaxe_enchantments:excavator",
+    "advanced_pickaxe_enchantments:telekinesis"
+  ]
+}

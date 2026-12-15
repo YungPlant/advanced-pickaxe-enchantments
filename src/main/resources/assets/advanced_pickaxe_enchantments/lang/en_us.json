@@ -1,0 +1,13 @@
+{
+  "enchantment.advanced_pickaxe_enchantments.auto_smelt": "Auto Smelt",
+  "enchantment.advanced_pickaxe_enchantments.vein_miner": "Vein Miner",
+  "enchantment.advanced_pickaxe_enchantments.excavator": "Excavator",
+  "enchantment.advanced_pickaxe_enchantments.telekinesis": "Telekinesis",
+  "enchantment.advanced_pickaxe_enchantments.auto_smelt.desc": "Mined blocks are smelted automatically using furnace recipes, granting the furnace experience.",
+  "enchantment.advanced_pickaxe_enchantments.vein_miner.desc": "Breaks connected blocks of the same ore at once.",
+  "enchantment.advanced_pickaxe_enchantments.excavator.desc": "Breaks a 3x3 area aligned with the mined face.",
+  "enchantment.advanced_pickaxe_enchantments.telekinesis.desc": "Mined drops go straight into your inventory.",
+  "commands.advanced_pickaxe_enchantments.reload.success": "Advanced Pickaxe Enchantments configuration reloaded.",
+  "commands.advanced_pickaxe_enchantments.reload.failure": "Could not reload the configuration: %s",
+  "commands.advanced_pickaxe_enchantments.info": "Auto Smelt: %s | Vein Miner: %s | Excavator: %s | Telekinesis: %s"
+}

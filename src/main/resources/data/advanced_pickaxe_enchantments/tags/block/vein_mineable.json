@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:ores",
+    { "id": "#c:ores", "required": false },
+    "minecraft:ancient_debris"
+  ]
+}

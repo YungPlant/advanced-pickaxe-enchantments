@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:spawner",
+    "minecraft:trial_spawner",
+    "minecraft:vault",
+    "minecraft:budding_amethyst",
+    "minecraft:reinforced_deepslate",
+    "minecraft:end_portal_frame",
+    "minecraft:respawn_anchor",
+    "minecraft:lodestone",
+    "minecraft:beacon",
+    "minecraft:conduit",
+    "minecraft:enchanting_table",
+    "minecraft:ender_chest",
+    "#minecraft:shulker_boxes",
+    "#minecraft:anvil"
+  ]
+}

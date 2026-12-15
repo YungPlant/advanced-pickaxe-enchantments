@@ -1,0 +1,13 @@
+{
+  "enchantment.advanced_pickaxe_enchantments.auto_smelt": "Autofundición",
+  "enchantment.advanced_pickaxe_enchantments.vein_miner": "Minero de vetas",
+  "enchantment.advanced_pickaxe_enchantments.excavator": "Excavador",
+  "enchantment.advanced_pickaxe_enchantments.telekinesis": "Telequinesis",
+  "enchantment.advanced_pickaxe_enchantments.auto_smelt.desc": "Los bloques extraídos se funden automáticamente usando las recetas del horno y otorgan su experiencia.",
+  "enchantment.advanced_pickaxe_enchantments.vein_miner.desc": "Rompe a la vez los bloques conectados del mismo mineral.",
+  "enchantment.advanced_pickaxe_enchantments.excavator.desc": "Rompe un área de 3x3 orientada según la cara minada.",
+  "enchantment.advanced_pickaxe_enchantments.telekinesis.desc": "Los objetos extraídos van directamente a tu inventario.",
+  "commands.advanced_pickaxe_enchantments.reload.success": "Configuración de Advanced Pickaxe Enchantments recargada.",
+  "commands.advanced_pickaxe_enchantments.reload.failure": "No se pudo recargar la configuración: %s",
+  "commands.advanced_pickaxe_enchantments.info": "Autofundición: %s | Minero de vetas: %s | Excavador: %s | Telequinesis: %s"
+}
